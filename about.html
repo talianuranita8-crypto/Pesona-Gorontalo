@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Pesona Gorut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: linear-gradient(to bottom, #F8F5F0, #ffffff); }
+        nav { position: fixed; top: 0; left: 0; right: 0; background-color: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 16px 20px; z-index: 1000; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); }
+        .nav-container { max-width: 1280px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; color: #0077B6; text-decoration: none; }
+        .nav-brand-icon { width: 32px; height: 32px; background: linear-gradient(135deg, #0077B6, #2D6A4F); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+        .nav-menu { display: none; list-style: none; gap: 24px; }
+        @media (min-width: 768px) { .nav-menu { display: flex; } }
+        .nav-menu a { color: #666666; text-decoration: none; font-size: 13px; font-weight: 500; transition: all 0.3s ease; }
+        .nav-menu a:hover, .nav-menu a.active { color: #0077B6; }
+        .mobile-menu-btn { display: flex; flex-direction: column; gap: 4px; background: none; border: none; cursor: pointer; padding: 8px; }
+        @media (min-width: 768px) { .mobile-menu-btn { display: none; } }
+        .mobile-menu-btn span { width: 24px; height: 2px; background-color: #222222; transition: all 0.3s ease; }
+        .mobile-menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(8px, 8px); }
+        .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
+        .mobile-menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -7px); }
+        .mobile-menu { display: none; position: fixed; top: 60px; left: 0; right: 0; background-color: white; border-bottom: 1px solid #e0e0e0; padding: 16px 20px; flex-direction: column; gap: 12px; z-index: 999; }
+        .mobile-menu.active { display: flex; }
+        .mobile-menu a { color: #666666; text-decoration: none; font-size: 14px; padding: 12px; border-radius: 8px; transition: all 0.3s ease; }
+        .mobile-menu a:hover, .mobile-menu a.active { background-color: #f0f0f0; color: #0077B6; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 80px 20px; }
+        .section-header { text-align: center; margin-bottom: 48px; }
+        .section-header h2 { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; color: #222222; margin-bottom: 16px; }
+        @media (min-width: 768px) { .section-header h2 { font-size: 48px; } }
+        .section-header p { font-size: 18px; color: #666666; max-width: 600px; margin: 0 auto; }
+        .about-content { display: grid; grid-template-columns: 1fr; gap: 48px; }
+        @media (min-width: 768px) { .about-content { grid-template-columns: repeat(2, 1fr); align-items: center; } }
+        .about-image { width: 100%; height: 300px; border-radius: 16px; overflow: hidden; background-color: #e0e0e0; }
+        .about-image img { width: 100%; height: 100%; object-fit: cover; }
+        .about-text h3 { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #222222; margin-bottom: 16px; }
+        .about-text p { font-size: 16px; color: #666666; line-height: 1.8; margin-bottom: 16px; }
+        .about-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px; }
+        .stat-item { background: linear-gradient(135deg, rgba(0, 119, 182, 0.1), rgba(45, 106, 79, 0.1)); padding: 16px; border-radius: 12px; text-align: center; }
+        .stat-number { font-size: 24px; font-weight: 700; color: #0077B6; }
+        .stat-text { font-size: 12px; color: #666666; margin-top: 4px; }
+        @media (max-width: 640px) { .container { padding: 60px 16px; } .section-header h2 { font-size: 32px; } .about-image { height: 200px; } }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="01-loading-screen-v2.html" class="nav-brand">
+                <div class="nav-brand-icon">P</div>
+                <span>Pesona Gorut</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="01-loading-screen-v2.html" class="nav-link">Loading</a></li>
+                <li><a href="02-navbar-hero-v2.html" class="nav-link">Hero</a></li>
+                <li><a href="03-statistics-v2.html" class="nav-link">Statistik</a></li>
+                <li><a href="04-destinations-v2.html" class="nav-link">Destinasi</a></li>
+                <li><a href="05-gallery-v2.html" class="nav-link">Galeri</a></li>
+                <li><a href="06-culture-v2.html" class="nav-link">Budaya</a></li>
+                <li><a href="07-cuisine-v2.html" class="nav-link">Kuliner</a></li>
+                <li><a href="08-event-v2.html" class="nav-link">Event</a></li>
+                <li><a href="09-accommodation-v2.html" class="nav-link">Akomodasi</a></li>
+                <li><a href="10-about-v2.html" class="nav-link active">Tentang</a></li>
+                <li><a href="11-faq-v2.html" class="nav-link">FAQ</a></li>
+                <li><a href="12-contact-v2.html" class="nav-link">Kontak</a></li>
+                <li><a href="13-footer-v2.html" class="nav-link">Footer</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="01-loading-screen-v2.html" class="mobile-link">Loading</a>
+            <a href="02-navbar-hero-v2.html" class="mobile-link">Hero</a>
+            <a href="03-statistics-v2.html" class="mobile-link">Statistik</a>
+            <a href="04-destinations-v2.html" class="mobile-link">Destinasi</a>
+            <a href="05-gallery-v2.html" class="mobile-link">Galeri</a>
+            <a href="06-culture-v2.html" class="mobile-link">Budaya</a>
+            <a href="07-cuisine-v2.html" class="mobile-link">Kuliner</a>
+            <a href="08-event-v2.html" class="mobile-link">Event</a>
+            <a href="09-accommodation-v2.html" class="mobile-link">Akomodasi</a>
+            <a href="10-about-v2.html" class="mobile-link">Tentang</a>
+            <a href="11-faq-v2.html" class="mobile-link">FAQ</a>
+            <a href="12-contact-v2.html" class="mobile-link">Kontak</a>
+            <a href="13-footer-v2.html" class="mobile-link">Footer</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="section-header">
+            <h2>Tentang Gorontalo Utara</h2>
+            <p>Mengenal lebih dekat keindahan dan potensi wisata kami</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663745116826/eaxpnWKfMwzQRZeb4X7Ndj/hero-beach-gorontalo-28UKvepCGJbzRjAhsDmguF.webp" alt="Gorontalo Utara">
+            </div>
+            <div class="about-text">
+                <h3>Pesona Gorontalo Utara</h3>
+                <p>Gorontalo Utara adalah sebuah kabupaten yang terletak di ujung utara Sulawesi, Indonesia. Daerah ini dikenal dengan keindahan alamnya yang menakjubkan, mulai dari pantai-pantai eksotis hingga pulau-pulau yang masih asri.</p>
+                <p>Dengan kekayaan budaya lokal yang unik dan kuliner yang lezat, Gorontalo Utara menawarkan pengalaman wisata yang tak terlupakan bagi setiap pengunjung. Kami berkomitmen untuk mempromosikan pariwisata berkelanjutan dan memberdayakan masyarakat lokal.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-text">Pulau Eksotis</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-text">Pantai Indah</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-text">Destinasi Wisata</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-text">Penginapan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.getElementById('mobileMenu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
